@@ -1,6 +1,6 @@
 Package: globalmacrodata
 Title: Global Macro Database
-Version: 1.2.0
+Version: 2.0.0
 Authors@R:
     c(person("Riccardo", "Dal Cero", email = "dalcero@safe-frankfurt.de", role = "cre"),
       person("Mohamed", "Lehbib", email = "lehbib@u.nus.edu", role = "aut"),
