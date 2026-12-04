@@ -99,7 +99,10 @@ Use \code{gmd(cite = "GMD")} to get the BibTeX code.
 }
 
 \examples{
-\dontrun{
+# Print the APA citation of the database (no download needed)
+gmd(print_option = "GMD")
+
+\donttest{
 # Load the latest full dataset
 df <- gmd()
 

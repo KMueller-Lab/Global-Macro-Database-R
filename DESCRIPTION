@@ -1,5 +1,5 @@
 Package: globalmacrodata
-Title: Global Macro Database R Package
+Title: Global Macro Database
 Version: 1.2.0
 Authors@R:
     c(person("Riccardo", "Dal Cero", email = "dalcero@safe-frankfurt.de", role = "cre"),
@@ -9,7 +9,7 @@ Description: Download and access the Global Macro Database (GMD) introduced by M
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Depends:
     R (>= 4.0.0)
 Imports:

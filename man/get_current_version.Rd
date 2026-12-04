@@ -12,3 +12,8 @@ A string representing the current version
 \description{
 Get current version of the Global Macro Database
 }
+\examples{
+\donttest{
+get_current_version()
+}
+}

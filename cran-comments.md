@@ -2,6 +2,15 @@
 
 This is a resubmission. In this version we have:
 
+- Removed the redundant "R Package" from the title.
+- Replaced \dontrun{} with \donttest{} in the examples of gmd(), since they
+  download data.
+- Added examples to get_available_versions() and get_current_version()
+  (in \donttest{}, as they download data).
+- Added a small executable example to gmd() that needs no download.
+
+Previous resubmission:
+
 - Replaced the non-standard license with the MIT license.
 - Added the DOI for the reference in the Description field.
 

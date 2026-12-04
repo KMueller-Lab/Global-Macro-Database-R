@@ -45,7 +45,10 @@
 #' @return A dataframe containing the requested macroeconomic data.
 #'
 #' @examples
-#' \dontrun{
+#' # Print the APA citation of the database (no download needed)
+#' gmd(print_option = "GMD")
+#'
+#' \donttest{
 #' # Load the latest full dataset
 #' df <- gmd()
 #'
