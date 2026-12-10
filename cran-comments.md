@@ -3,6 +3,7 @@
 This is a resubmission. In this version we have:
 
 - Increased the version to 2.0.0.
+- Changed the maintainer from Riccardo Dal Cero to Mohamed Lehbib.
 - Removed the redundant "R Package" from the title.
 - Replaced \dontrun{} with \donttest{} in the examples of gmd(), since they
   download data.
