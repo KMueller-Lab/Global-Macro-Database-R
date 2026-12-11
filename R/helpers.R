@@ -57,6 +57,10 @@
 #' Get available versions of the Global Macro Database
 #'
 #' @return A character vector of available versions
+#' @examples
+#' \donttest{
+#' get_available_versions()
+#' }
 #' @export
 get_available_versions <- function() {
   versions_df <- .gmd_load_versions_df()
@@ -75,6 +79,10 @@ get_available_versions <- function() {
 #' Get current version of the Global Macro Database
 #'
 #' @return A string representing the current version
+#' @examples
+#' \donttest{
+#' get_current_version()
+#' }
 #' @export
 get_current_version <- function() {
   versions <- get_available_versions()

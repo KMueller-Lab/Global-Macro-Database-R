@@ -2,6 +2,20 @@
 
 This is a resubmission. In this version we have:
 
+- Increased the version to 2.0.0.
+- Changed the maintainer from Riccardo Dal Cero to Mohamed Lehbib.
+- Removed the redundant "R Package" from the title.
+- Replaced \dontrun{} with \donttest{} in the examples of gmd(), since they
+  download data.
+- Added examples to get_available_versions() and get_current_version()
+  (in \donttest{}, as they download data).
+- Added a small executable example to gmd() that needs no download.
+- Limited the \donttest{} examples of gmd() to small downloads that fall back
+  to files bundled with the package when the server cannot be reached.
+- Removed an inaccurate statement about dependencies from the Description.
+
+Previous resubmission:
+
 - Replaced the non-standard license with the MIT license.
 - Added the DOI for the reference in the Description field.
 
@@ -12,7 +26,6 @@ This is the first CRAN submission of the Global Macro Database R package (GMD R)
 ### Changes in v1.2.0
 
 - Fixed: moved `haven` from Suggests to Imports (required for reading .dta files)
-- Aligned: version number with Python and MATLAB implementations (v1.2.0)
 
 ### Installation tested
 
