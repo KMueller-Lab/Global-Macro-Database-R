@@ -12,6 +12,7 @@ This is a resubmission. In this version we have:
 - Added a small executable example to gmd() that needs no download.
 - Limited the \donttest{} examples of gmd() to small downloads that fall back
   to files bundled with the package when the server cannot be reached.
+- Removed an inaccurate statement about dependencies from the Description.
 
 Previous resubmission:
 
