@@ -49,45 +49,17 @@
 #' gmd(print_option = "GMD")
 #'
 #' \donttest{
-#' # Load the latest full dataset
-#' df <- gmd()
-#'
-#' # Load specific variables
-#' df <- gmd(variables = c("rGDP", "infl", "unemp"))
-#'
-#' # Load data for a specific country
-#' df <- gmd(country = "USA")
-#'
-#' # Restrict to a range of years
-#' df <- gmd(country = "USA", variables = "rGDP", start_year = 2000, end_year = 2010)
-#'
-#' # Load a specific version for reproducibility
-#' df <- gmd(version = "2026_09")
-#'
 #' # List all available versions
 #' gmd(version = "list")
-#'
-#' # Access raw data for a single variable
-#' df <- gmd(variables = "rGDP", raw = TRUE)
 #'
 #' # List available variables
 #' df <- gmd(vars = TRUE)
 #'
 #' # List available countries
 #' df <- gmd(iso = TRUE)
-#'
-#' # Access data from a specific source
-#' df <- gmd(sources = "IMF_WEO")
-#'
-#' # Access specific variables from a source
-#' df <- gmd(sources = "IMF_WEO", variables = "nGDP")
-#'
-#' # List all available sources
-#' gmd(sources = "list")
-#'
-#' # Get BibTeX citation
-#' gmd(cite = "GMD")
 #' }
+#'
+#' # See the README for examples that load data
 #'
 #' @section Citation:
 #' When using the Global Macro Database, please cite:

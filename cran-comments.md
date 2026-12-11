@@ -10,6 +10,8 @@ This is a resubmission. In this version we have:
 - Added examples to get_available_versions() and get_current_version()
   (in \donttest{}, as they download data).
 - Added a small executable example to gmd() that needs no download.
+- Limited the \donttest{} examples of gmd() to small downloads that fall back
+  to files bundled with the package when the server cannot be reached.
 
 Previous resubmission:
 
