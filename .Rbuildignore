@@ -11,3 +11,4 @@
 ^\.Rbuildignore$
 ^\.Rhistory$
 
+^review_pr16\.R$
