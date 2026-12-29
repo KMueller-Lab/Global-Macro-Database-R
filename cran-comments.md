@@ -26,7 +26,7 @@ This is the first CRAN submission of the Global Macro Database R package (GMD R)
 - **Authors**: Mohamed Lehbib, Karsten Müller
 - **License**: MIT
 - **Repository**: https://github.com/KMueller-Lab/Global-Macro-Database-R
-- **Paper**: Müller, K., Xu, C., Lehbib, M., & Chen, Z. (2025). The Global Macro Database: A New International Macroeconomic Dataset (NBER Working Paper No. 33714).
+- **Paper**: Müller, K., Xu, C., & Lehbib, M. (2026). The Very Long-Run Costs of Financial Crises. Working Paper.
 
 ### Data source
 

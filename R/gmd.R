@@ -89,8 +89,8 @@
 #' @section Citation:
 #' When using the Global Macro Database, please cite:
 #'
-#' Müller, K., Xu, C., Lehbib, M., & Chen, Z. (2025). The Global Macro Database:
-#' A New International Macroeconomic Dataset (NBER Working Paper No. 33714).
+#' Müller, K., Xu, C., & Lehbib, M. (2026). The Very Long-Run Costs of Financial
+#' Crises. Working Paper.
 #'
 #' Use \code{gmd(cite = "GMD")} to get the BibTeX code.
 #'
@@ -123,7 +123,7 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     }
     opt <- tolower(trimws(print_option))
     if (opt == "gmd") {
-      message("M\u00fcller, K., Xu, C., Lehbib, M., & Chen, Z. (2025). The Global Macro Database: A New International Macroeconomic Dataset (NBER Working Paper No. 33714).")
+      message("M\u00fcller, K., Xu, C., & Lehbib, M. (2026). The Very Long-Run Costs of Financial Crises. Working Paper.")
       return(invisible(NULL))
     }
     if (opt == "stata") {
@@ -133,7 +133,7 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     stop("Invalid option for print(). valid arguments are 'GMD' or 'Stata'.")
   }
 
-  message("Global Macro Database by M\u00fcller, Xu, Lehbib, and Chen (2025)")
+  message("Global Macro Database by M\u00fcller, Xu, and Lehbib (2026)")
   message("Website: https://www.globalmacrodata.com")
   message("")
 
@@ -275,7 +275,7 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     message(sprintf("Version: %s", version))
     message("")
     message("When using these data, please cite:")
-    message("M\u00fcller, K., Xu, C., Lehbib, M., & Chen, Z. (2025). The Global Macro Database.")
+    message("M\u00fcller, K., Xu, C., & Lehbib, M. (2026). The Very Long-Run Costs of Financial Crises.")
     message("To get BibTeX: gmd(cite = 'GMD')")
   }
 

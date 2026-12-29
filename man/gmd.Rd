@@ -83,8 +83,8 @@ all specified variables are missing.
 
 When using the Global Macro Database, please cite:
 
-Müller, K., Xu, C., Lehbib, M., & Chen, Z. (2025). The Global Macro Database:
-A New International Macroeconomic Dataset (NBER Working Paper No. 33714).
+Müller, K., Xu, C., & Lehbib, M. (2026). The Very Long-Run Costs of Financial
+Crises. Working Paper.
 
 Use \code{gmd(cite = "GMD")} to get the BibTeX code.
 }
