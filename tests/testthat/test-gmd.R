@@ -220,6 +220,14 @@ test_that("raw data works", {
   expect_gt(nrow(df), 0)
 })
 
+test_that("raw data drops sources with no data for the selected country", {
+  skip_on_cran()
+  skip_if_offline()
+
+  df <- gmd(variables = "rGDP", raw = TRUE, country = "FRA")
+  expect_true(all(vapply(df, function(col) any(!is.na(col)), logical(1))))
+})
+
 # ==============================================================================
 # Sources
 # ==============================================================================
