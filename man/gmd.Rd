@@ -76,8 +76,10 @@ cleaned data sources from the original providers. The dataset is updated quarter
 with occasional patches; versions follow the naming convention YYYY_MM.
 }
 \details{
-When variables are specified, the function automatically drops observations where
-all specified variables are missing.
+When variables are specified, the function drops, for each country, the years
+before the first year in which any of the specified variables is available.
+Later years in which all specified variables are missing are kept, so the panel
+has no internal gaps (the same rule as the Stata, Python, Julia and MATLAB packages).
 }
 \section{Citation}{
 

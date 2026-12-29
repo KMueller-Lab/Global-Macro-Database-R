@@ -196,14 +196,15 @@ test_that("specific variables work", {
   expect_true(all(c("rGDP", "infl", "unemp") %in% names(df)))
 })
 
-test_that("rows with all specified variables missing are dropped", {
+test_that("years before a country's first data are dropped, later gaps kept", {
   skip_on_cran()
   skip_if_offline()
 
   df_full <- gmd(country = "USA")
   df_var <- gmd(country = "USA", variables = "rGDP")
   expect_lte(nrow(df_var), nrow(df_full))
-  expect_true(all(!is.na(df_var$rGDP)))
+  expect_false(is.na(df_var$rGDP[which.min(df_var$year)]))
+  expect_equal(nrow(df_var), sum(df_full$year >= min(df_full$year[!is.na(df_full$rGDP)])))
 })
 
 # ==============================================================================

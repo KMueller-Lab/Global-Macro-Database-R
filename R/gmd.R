@@ -7,8 +7,10 @@
 #' cleaned data sources from the original providers. The dataset is updated quarterly,
 #' with occasional patches; versions follow the naming convention YYYY_MM.
 #'
-#' When variables are specified, the function automatically drops observations where
-#' all specified variables are missing.
+#' When variables are specified, the function drops, for each country, the years
+#' before the first year in which any of the specified variables is available.
+#' Later years in which all specified variables are missing are kept, so the panel
+#' has no internal gaps (the same rule as the Stata, Python, Julia and MATLAB packages).
 #'
 #' @param variables A character vector of variable names to include (e.g., \code{"rGDP"}
 #'   or \code{c("rGDP", "unemp")}). Case-insensitive (e.g. \code{"rgdp"} matches
@@ -600,8 +602,12 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     df <- df[, c(required_cols, available_vars), drop = FALSE]
 
     if (length(available_vars) > 0) {
-      has_data <- rowSums(!is.na(df[, available_vars, drop = FALSE])) > 0
-      df <- df[has_data, , drop = FALSE]
+      # Keep each country's years from its first year with data on any requested
+      # variable (parity with Stata/Python/Julia/MATLAB; later empty years stay).
+      df <- df[order(df$ISO3, df$year), , drop = FALSE]
+      valid_count <- rowSums(!is.na(df[, available_vars, drop = FALSE]))
+      started <- ave(valid_count, df$ISO3, FUN = cumsum) > 0
+      df <- df[started, , drop = FALSE]
     }
   }
 
