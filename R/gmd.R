@@ -538,6 +538,9 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     }
 
     df <- apply_year_filter(df)
+    # Drop source columns with no data for the selected countries and years
+    # (parity with Stata/Python).
+    df <- drop_na_cols(df, protect = ID_COLS)
     df <- reorder_cols(df)
     df <- df[order(df$countryname, df$year), ]
 
