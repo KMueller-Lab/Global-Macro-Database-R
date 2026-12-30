@@ -16,11 +16,11 @@
 
 <p align="center"><a href="https://www.globalmacrodata.com/research-paper.html" target="_blank" rel="noopener noreferrer">Link to paper</a></p>
 
-This repository complements the paper, **Müller, Xu, and Lehbib (2026)**, which introduces a panel dataset of **47 core macroeconomic variables (provided as 77 harmonized series) across 239 countries and territories** from historical records beginning in the year **1086** until **2025**, including projections through the year **2031**.
+This repository complements the paper, **Müller, Xu, and Lehbib (2026)**, which introduces a panel dataset of **47 core macroeconomic variables (provided as 78 harmonized series) across 239 countries and territories** from historical records beginning in the year **1086** until **2025**, including projections through the year **2032**.
 
 ## Features
 
-- **Unparalleled Coverage**: Combines data from **37 contemporary sources** (e.g., IMF, World Bank, OECD) and **141 historical datasets**, totaling **178 sources**.
+- **Unparalleled Coverage**: Combines data from **38 contemporary sources** (e.g., IMF, World Bank, OECD) and **142 historical datasets**, totaling **180 sources**.
 - **Extensive Variables**: GDP, inflation, government finance, trade, employment, interest rates, and more.
 - **Harmonized Data**: Resolves inconsistencies and splices all available data together.
 - **Scheduled Updates**: Regular releases ensure data reliability.
