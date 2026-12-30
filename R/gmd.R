@@ -3,7 +3,7 @@
 #' This function downloads and loads the Global Macro Database (GMD), the world's
 #' most comprehensive repository of macroeconomic statistics. Users can specify which
 #' version to load, which variables to keep, and filter for specific countries. Users
-#' can also download the underlying data, which means easy access to the 180
+#' can also download the underlying data, which means easy access to the 174
 #' cleaned data sources from the original providers. The dataset is updated quarterly,
 #' with occasional patches; versions follow the naming convention YYYY_MM.
 #'
