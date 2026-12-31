@@ -20,7 +20,7 @@ This repository complements the paper, **Müller, Xu, and Lehbib (2026)**, which
 
 ## Features
 
-- **Unparalleled Coverage**: Combines data from **38 contemporary sources** (e.g., IMF, World Bank, OECD) and **136 historical datasets**, totaling **174 sources**.
+- **Unparalleled Coverage**: Combines data from **38 contemporary sources** (e.g., IMF, World Bank, OECD) and **136 historical datasets**, totaling **187 sources**.
 - **Extensive Variables**: GDP, inflation, government finance, trade, employment, interest rates, and more.
 - **Harmonized Data**: Resolves inconsistencies and splices all available data together.
 - **Scheduled Updates**: Regular releases ensure data reliability.
