@@ -12,3 +12,8 @@ A character vector of available versions
 \description{
 Get available versions of the Global Macro Database
 }
+\examples{
+\donttest{
+get_available_versions()
+}
+}

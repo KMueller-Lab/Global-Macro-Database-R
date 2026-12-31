@@ -147,7 +147,7 @@ Please visit this [repository](https://github.com/KMueller-Lab/Global-Macro-Data
 
 ## Maintainer
 
-*   **Riccardo Dal Cero** (Leibniz Institute for Financial Research (SAFE)) - [dalcero@safe-frankfurt.de](mailto:dalcero@safe-frankfurt.de)
+*   **Mohamed Lehbib** (National University of Singapore) - [lehbib@u.nus.edu](mailto:lehbib@u.nus.edu)
 
 ## License & Terms of Use
 
