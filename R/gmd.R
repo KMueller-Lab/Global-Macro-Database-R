@@ -54,6 +54,9 @@
 #' # Load specific variables
 #' df <- gmd(variables = c("rGDP", "infl", "unemp"))
 #'
+#' # Add the forecast marker of a variable (1 = forecast)
+#' df <- gmd(variables = c("rGDP", "forecast_rGDP"))
+#'
 #' # Load data for a specific country
 #' df <- gmd(country = "USA")
 #'
@@ -502,6 +505,8 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
     valid_vars <- get_varlist()$variables
     # Match variable names case-insensitively and normalize to the dataset's
     # canonical casing (e.g. "rgdp" -> "rGDP"), consistent with Python/Stata.
+    # The main dataset also holds forecast markers (forecast_<variable>, 1 = forecast).
+    if (!raw) valid_vars <- c(valid_vars, paste0("forecast_", valid_vars))
     canonical <- valid_vars[match(tolower(variables), tolower(valid_vars))]
     invalid_vars <- variables[is.na(canonical)]
     if (length(invalid_vars) > 0) {
@@ -597,6 +602,12 @@ gmd <- function(variables = NULL, country = NULL, version = NULL,
   if (!is.null(variables)) {
     required_cols <- c("ISO3", "countryname", "year", "id")
     available_vars <- intersect(variables, colnames(df))
+
+    no_marker <- grep("^forecast_", setdiff(variables, available_vars), value = TRUE)
+    if (length(no_marker) > 0) {
+      stop(sprintf("No forecast marker in version %s: %s",
+                  current_version, paste(no_marker, collapse = ", ")))
+    }
 
     if (length(available_vars) == 0) {
       warning("None of the requested variables are available in the dataset.")

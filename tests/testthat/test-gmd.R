@@ -431,6 +431,20 @@ test_that("variable matching is case-insensitive (#5)", {
   expect_equal(nrow(df_lower), nrow(df_canon))
 })
 
+test_that("forecast markers can be requested by name", {
+  skip_on_cran()
+  skip_if_offline()
+
+  df <- gmd(variables = c("nGDP", "FORECAST_ngdp"), country = "USA", version = "2026_12")
+  expect_true(all(c("nGDP", "forecast_nGDP") %in% names(df)))
+  expect_equal(df$forecast_nGDP[df$year == 2024], 0, ignore_attr = TRUE)
+  expect_equal(df$forecast_nGDP[df$year == 2031], 1, ignore_attr = TRUE)
+
+  expect_error(gmd(variables = "forecast_BankingCrisis", version = "2026_12"), "No forecast marker")
+  expect_error(gmd(variables = "forecast_nonsense"), "Invalid variable")
+  expect_error(gmd(variables = "forecast_nGDP", raw = TRUE), "Invalid variable")
+})
+
 test_that("start_year and end_year filter the year range (#7)", {
   skip_on_cran()
   skip_if_offline()
