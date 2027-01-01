@@ -108,6 +108,9 @@ df <- gmd()
 # Load specific variables
 df <- gmd(variables = c("rGDP", "infl", "unemp"))
 
+# Add the forecast marker of a variable (1 = forecast)
+df <- gmd(variables = c("rGDP", "forecast_rGDP"))
+
 # Load data for a specific country
 df <- gmd(country = "USA")
 
